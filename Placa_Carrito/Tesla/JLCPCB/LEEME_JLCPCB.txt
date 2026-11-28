@@ -1,5 +1,5 @@
 ================================================================================
-PAQUETE DE FABRICACION Y ENSAMBLAJE JLCPCB — TESLA v2.7 (CIRCUITLY)
+PAQUETE DE FABRICACION Y ENSAMBLAJE JLCPCB — TESLA v2.9 (CIRCUITLY)
 ================================================================================
 
 1. ARCHIVOS PARA SUBIR EN JLCPCB (www.jlcpcb.com)
@@ -40,3 +40,8 @@ PAQUETE DE FABRICACION Y ENSAMBLAJE JLCPCB — TESLA v2.7 (CIRCUITLY)
        motores o bateria LiPo 3S. Verificar +5.0V, +3.265V y TP11 (1.98V).
 
 [v2.7] Upgrade adicional: C6 en /Externo/VBAT actualizado de 25V -> 35V (MVK 35V100 M 6.3*8, C350012, derating 36% en 3S, +10V margen sobre SMBJ15A 24.4V).
+[v2.8] Auditoria Forense JLCPCB 3D (CPL): Corregidas las rotaciones CPL de los 13 circuitos integrados SOT-23-5 / SOT-23-6 / TSOT-23-5 / TSOT-23-6 (U6, U9, U10, U13, U15, U16, U18, U19, U20, U21, U22, U24, U25) de -90 deg -> +180 deg (estandar real JLCPCB verificado en previsualizacion 3D viva!).
+[v2.9] Auditoria 3D Cara Inferior + Auditoria Forense 148 piezas:
+  - J6 (WAGO 2604-1102, C3309286): huella corregida a matriz oficial del datasheet p.2 (5.00 x 8.20 mm en lugar de 5.30 mm, taladro 1.40 mm / pad 2.60 mm), pista F.Cu Net-(D8-A) extendida limpiamente al pad frontal (Y=224.275mm), CPL devuelto al centroide exacto de pads (120.0000mm, -220.1750mm) y Gerbers ZIP re-exportados con 0/0/0 DRC y 0 esquinas de 90 grados.
+  - D8 (SS10U45 TO-277, C698773): corregido desfase CPL de -1.74 mm -> centroide exacto de pads (118.0000mm, -204.0475mm, Rot=90.0), identico al estandar verificado en 3D vivo en Eddyson Drone D16.
+  - SI REQUIERE RESUBIR Gerbers + CPL!
